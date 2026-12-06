@@ -7,7 +7,7 @@
 <meta name="description" content="Tools and archives offered for practice, study and daily life.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Geist:wght@400;500;600&display=swap">
 <script>
 (function(){try{var t=localStorage.getItem('theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}})();
 </script>
@@ -15,7 +15,7 @@
 :root{--bg:#FFFFFF;--fg:#111113;--muted:#62626A;--line:#E8E8EB;--c1:#6366F1;--c2:#EC4899;--c3:#06B6D4;--coral:#FF5A36;--amber:#F5A800;--violet:#A855F7;--teal:#14B8A6;--blue:#3B82F6;--pink:#EC4899}
 [data-theme=dark]{--bg:#0E0E10;--fg:#F2F2F3;--muted:#9A9AA1;--line:#26262B;--c1:#818CF8;--c2:#F472B6;--c3:#22D3EE;--coral:#FF7A59;--amber:#FFC23D;--violet:#C084FC;--teal:#4FD1C5;--blue:#60A5FA;--pink:#F472B6}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,sans-serif;transition:background .2s,color .2s;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Geist,system-ui,-apple-system,sans-serif;transition:background .2s,color .2s;-webkit-font-smoothing:antialiased}
 .wrap{max-width:680px;margin:0 auto;padding:48px 24px 64px;display:flex;flex-direction:column;gap:96px}
 header{display:flex;justify-content:space-between;align-items:center}
 .dots{display:flex;gap:4px}.dots span{width:6px;height:6px;border-radius:999px}
@@ -23,7 +23,7 @@ header{display:flex;justify-content:space-between;align-items:center}
 .toggle:focus-visible,a:focus-visible{outline:2px solid var(--c1);outline-offset:3px}
 [data-theme=dark] .moon,[data-theme=light] .sun{display:none}
 .hero{display:flex;flex-direction:column;gap:16px}
-h1{margin:0;font-size:44px;line-height:1.1;font-weight:600;letter-spacing:-.03em}
+h1{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:62px;line-height:1.05;font-weight:500;letter-spacing:-.01em}
 .lead{margin:0;font-size:18px;line-height:1.6;color:var(--muted);max-width:520px}
 nav{display:flex;flex-direction:column;gap:64px}
 section{display:flex;flex-direction:column}
@@ -42,7 +42,7 @@ h3{margin:0;font-size:13px;font-weight:500;padding-bottom:16px;border-bottom:1px
 .host svg{stroke:var(--c)}
 footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted)}
 footer a{color:var(--muted)}
-@media (max-width:520px){h1{font-size:36px}.wrap{gap:72px}.host span{display:none}}
+@media (max-width:520px){h1{font-size:48px}.wrap{gap:72px}.host span{display:none}}
 </style>
 </head>
 <body>
